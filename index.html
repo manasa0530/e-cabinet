@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+   <div class="fixed1-top">
+         <div class="container">
+        <nav class="navbar navbar-expand-lg">
+  <div class="container-fluid p-2">
+    <h3 class="navbar-brand logo fix-tp">Welcome to eCabinets</h3>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse me-auto" id="navbarText">
+      <ul class="navbar-nav mb-2 mb-lg-0 ms-auto gap-3">
+        <li class="nav-item">
+          <a class="nav-link active fix-tp" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active fix-tp" href="#about">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active fix-tp" href="#services">Contractors</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link active fix-tp" aria-current="page" href="#team">Builder’s Surplus</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link active fix-tp" aria-current="page" href="#contact">Warranty</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active fix-tp" aria-current="page" href="#team">Help & FAQs</a>
+        </li>
+      </ul>
+      
+      
+      <ul class="navbar-nav mb-2 mb-lg-0 ms-auto gap-4">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-instagram text-white" viewBox="0 0 16 16">
+  <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
+</svg>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="#about"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-facebook text-white" viewBox="0 0 16 16">
+  <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
+</svg></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="#about"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter text-white" viewBox="0 0 16 16">
+  <path d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334q.002-.211-.006-.422A6.7 6.7 0 0 0 16 3.542a6.7 6.7 0 0 1-1.889.518 3.3 3.3 0 0 0 1.447-1.817 6.5 6.5 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.32 9.32 0 0 1-6.767-3.429 3.29 3.29 0 0 0 1.018 4.382A3.3 3.3 0 0 1 .64 6.575v.045a3.29 3.29 0 0 0 2.632 3.218 3.2 3.2 0 0 1-.865.115 3 3 0 0 1-.614-.057 3.28 3.28 0 0 0 3.067 2.277A6.6 6.6 0 0 1 .78 13.58a6 6 0 0 1-.78-.045A9.34 9.34 0 0 0 5.026 15"/>
+</svg></a>
+        </li>
+        </ul>
+      </ul>
+    </div>
+  </div>
+  </nav>
+  </div>
+</div>
+
+<div class="nav-btm">
+  <div class="container">
+    <nav class="navbar navbar-expand-lg ">
+  <div class="container-fluid ">
+    <a class="navbar-brand" href="#">
+      <img src="assets/logo.png" alt="" class="head-logo">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <form class="d-flex col-7 justify-content-around" role="search">
+        <input class="form-control search1" type="search" placeholder="Search for products" aria-label="Search"/>
+        <button class="search-btn" type="submit">Search</button>
+      </form>
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0 justify-content-evenly gap-3">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">
+            <i class="fa-solid fa-headphones headphones"></i>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">
+            <div class="d-flex flex-column cont">
+              <p>Call us Now</p>
+              <p>+91 8688981361</p>
+            </div>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">
+            <i class="fa-solid fa-user nav-icon1"></i>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">
+            <i class="fa-solid fa-heart nav-icon1"></i>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">
+            <i class="fa-solid fa-bag-shopping nav-icon1 "></i>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+  </div>
+</div>
+<div class="container">
+  <nav class="navbar navbar-expand-lg">
+  <div class="container-fluid">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav justify-content-evenly m-auto gap-4">
+        <a class="nav-link active" aria-current="page" href="#">Home</a>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Categories
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+        <a class="nav-link active" href="#">Gallary</a>
+        <a class="nav-link active" href="#">InfoBase</a>
+        <a class="nav-link active" aria-current="page" href="#">Contact Us</a>
+      </div>
+    </div>
+  </div>
+</nav>
+</div>
+<div class="whole-container">
+  <div class="home">
+    <div class="container">
+      <div class="home-cont">
+        <div class="whole-head d-flex flex-column col-12 col-lg-8 ">
+          <h1 class="head-h1 align-content-start">Premium Custom Cabinets Countertops Woodwork</h1>
+          <h2 class="head-h2 col-lg-10">Custom kitchens bathroom vanities butcher block countertops mantels furniture crafted with quality</h2>
+          <br>
+          <button class="col-4 col-lg-2 shop-now">Shop Now <i class="fa-solid fa-arrow-right"></i></button>
+          <br>
+        </div>
+      </div>
+
+    </div>
+  </div> 
+  <div class="card-whole mt-4 mb-4">
+    <div class="container">
+      <div class="d-flex gap-3 car-div justify-content-between m-auto mt-4 mb-4 container">
+        <div class="card1 flex-column d-flex col-12 col-lg-6 p-3">
+          <div class="card-cont">
+          <button class="col-3 col-lg-3 p-1 m-2 shop-now sp1">25% off</button>
+          <p class="card-cont card-txt">Custom Kitchens</p><br>
+          <p class="card-txt1 col-12 col-lg-8">Premium custom kitchen cabinets and complete kitchen solutions.</p>
+          </div>
+        </div>
+
+        <div class="card1 card2 flex-column d-flex col-12 col-lg-6 p-3">
+          <div class="card-cont">
+          <button class="col-3 col-sm-4 col-lg-3 p-1 m-2 shop-now sp1">25% off</button>
+          <p class="card-cont card-txt">Bathroom Vanities</p><br>
+          <p class="card-txt1 col-12 col-lg-8">Stylish vanities, linen cabinets, and bathroom storage solutions.</p>
+          </div>
+        </div>
+
+      </div>
+      <div class="explore-whole">
+        <div class="container">
+          <div class="head2 m-lg-4">
+            <p class="head3 text-center">Explore Our Product Categories</p>
+          </div>
+
+
+          <div class="div-whole">
+              <div class="whole-card d-flex col-12 flex-wrap">
+                <div class="d-flex flex-column m-auto individual-card col-12 col-lg-3">
+                  <div class="c-img1 p-2">
+
+                  </div>
+                  <!-- <img src="assets/c-img1.png" alt="" class="c-img p-2"> -->
+                  <a href="#" class="head4 mt-lg-2">Kitchen <i class="fa-solid fa-arrow-right fs-5 m-2"></i></a>
+                </div>
+
+                <div class="d-flex flex-column  m-auto individual-card col-12 col-lg-3">
+                  <div class="c-img1 ig2 p-2">
+
+                  </div>
+                  <a href="#" class="head4 mt-lg-2">Bathrooms <i class="fa-solid fa-arrow-right fs-5 m-2"></i></a>
+                </div>
+
+                <div class="d-flex flex-column  m-auto individual-card col-12 col-lg-3">
+                   <div class="c-img1 ig3 p-2">
+
+                  </div>
+                  <a href="#" class="head4 mt-lg-2">Furniture <i class="fa-solid fa-arrow-right fs-5 m-2"></i></a>
+                </div>
+
+               <div class="d-flex flex-column m-auto individual-card col-12 col-lg-3">
+                   <div class="c-img1 ig4 p-2">
+
+                  </div>
+                  <a href="#" class="head4 mt-lg-2">Countertaps <i class="fa-solid fa-arrow-right fs-5 m-2"></i></a>
+                </div>
+                <div class="d-flex flex-column m-auto individual-card col-12 col-lg-3">
+                   <div class="c-img1 ig5 p-2">
+
+                  </div>
+                  <a href="#" class="head4 mt-lg-2">Mantels <i class="fa-solid fa-arrow-right fs-5 m-2"></i></a>
+                </div>
+                <div class="d-flex flex-column m-auto individual-card col-12 col-lg-3">
+                   <div class="c-img1 ig6 p-2">
+
+                  </div>
+                  <a href="#" class="head4 mt-lg-2">Butcher Black<i class="fa-solid fa-arrow-right fs-5 m-2"></i></a>
+                </div>
+                <div class="d-flex flex-column m-auto individual-card col-12 col-lg-3">
+                   <div class="c-img1 ig7 p-2">
+
+                  </div>
+                  <a href="#" class="head4 mt-lg-2">Doors <i class="fa-solid fa-arrow-right fs-5 m-2"></i></a>
+                </div>
+                <div class="d-flex flex-column m-auto individual-card col-12 col-lg-3">
+                   <div class="c-img1 ig8 p-2">
+
+                  </div>
+                  <a href="#" class="head4 mt-lg-2">Contractors<i class="fa-solid fa-arrow-right fs-5 m-2"></i></a>
+                </div>
+                <div class="d-flex flex-column m-auto individual-card col-12 col-lg-3">
+                   <div class="c-img1 ig9 p-2">
+
+                  </div>
+                  <a href="#" class="head4 mt-lg-2">Cabinet Hardware<i class="fa-solid fa-arrow-right fs-5 m-2"></i></a>
+                </div>
+                <div class="d-flex flex-column m-auto individual-card col-12 col-lg-3">
+                   <div class="c-img1 ig10 p-2">
+
+                  </div>
+                  <a href="#" class="head4 mt-lg-2">Accessories<i class="fa-solid fa-arrow-right fs-5 m-2"></i></a>
+                </div>
+                <div class="d-flex flex-column m-auto individual-card col-12 col-lg-3">
+                   <div class="c-img1 ig11 p-2">
+
+                  </div>
+                  <a href="#" class="head4 mt-lg-2">Wine Room<i class="fa-solid fa-arrow-right fs-5 m-2"></i></a>
+                </div>
+                <div class="d-flex flex-column m-auto individual-card col-12 col-lg-3">
+                   <div class="c-img1 ig12 p-2">
+
+                  </div>
+                  <a href="#" class="head4 mt-lg-2">Construction Books<i class="fa-solid fa-arrow-right fs-5 m-2"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="explore-whole">
+        <div class="container">
+          <div class="head2 m-lg-4">
+            <p class="head3 text-center">Featured Products</p>
+          </div>
+
+          <div class="div-whole">
+              <div class="whole-card d-flex col-12 flex-wrap">
+                <div class="d-flex flex-column col-12 col-lg-4 m-auto individual-card p-lg-4">
+                  <div class="s-img1 d-flex">
+                    <div class="s-cont">
+                    <p class="cont">QUICK VIEW</p>
+                  </div>
+                  </div>
+                  <div class="d-flex flex-row justify-content-between pt-2 kitchen">
+                  <p class="text-secondary">Kitchens</p>
+                  <i class="fa-regular fa-heart head3"></i>
+                </div>
+                  <p class="prd-txt">Designer Shaker Kitchen Cabinet</p>
+                  <p class="price"><span class="strike-txt"><strike class="text-secondary">₹15000.00</strike></span> ₹13800.00
+                  </p>
+                </div>
+
+                <div class="d-flex flex-column col-12 col-lg-4 m-auto individual-card p-lg-4">
+                  <div class="s-img1 s-ig2 d-flex">
+                    <div class="s-cont">
+                    <p class="cont">QUICK VIEW</p>
+                  </div>
+                  </div>
+                  <div class="d-flex flex-row justify-content-between pt-2 kitchen">
+                  <p class="text-secondary">Kitchens</p>
+                  <i class="fa-regular fa-heart head3"></i>
+                </div>
+                  <p class="prd-txt">Designer Shaker Kitchen Cabinet</p>
+                  <p class="price"><span class="strike-txt"><strike class="text-secondary">₹15000.00</strike></span> ₹13800.00
+                  </p>
+                </div>
+
+                <div class="d-flex flex-column col-12 col-lg-4 m-auto individual-card p-lg-4">
+                  <div class="s-img1 s-ig3 d-flex">
+                    <div class="s-cont">
+                    <p class="cont">QUICK VIEW</p>
+                  </div>
+                  </div>
+                  <div class="d-flex flex-row justify-content-between pt-2 kitchen">
+                  <p class="text-secondary">Kitchens</p>
+                  <i class="fa-regular fa-heart head3"></i>
+                </div>
+                  <p class="prd-txt">Designer Shaker Kitchen Cabinet</p>
+                  <p class="price"><span class="strike-txt"><strike class="text-secondary">₹15000.00</strike></span> ₹13800.00
+                  </p>
+                </div>
+
+                <div class="d-flex flex-column col-12 col-lg-4 m-auto individual-card p-lg-4">
+                  <div class="s-img1 s-ig4 d-flex">
+                    <div class="s-cont">
+                    <p class="cont">QUICK VIEW</p>
+                  </div>
+                  </div>
+                  <div class="d-flex flex-row justify-content-between pt-2 kitchen">
+                  <p class="text-secondary">Kitchens</p>
+                  <i class="fa-regular fa-heart head3"></i>
+                </div>
+                  <p class="prd-txt">Designer Shaker Kitchen Cabinet</p>
+                  <p class="price"><span class="strike-txt"><strike class="text-secondary">₹15000.00</strike></span> ₹13800.00
+                  </p>
+                </div>
+
+                 <div class="d-flex flex-column col-12 col-lg-4 m-auto individual-card p-lg-4">
+                  <div class="s-img1 s-ig5 d-flex">
+                    <div class="s-cont">
+                    <p class="cont">QUICK VIEW</p>
+                  </div>
+                  </div>
+                  <div class="d-flex flex-row justify-content-between pt-2 kitchen">
+                  <p class="text-secondary">Kitchens</p>
+                  <i class="fa-regular fa-heart head3"></i>
+                </div>
+                  <p class="prd-txt">Designer Shaker Kitchen Cabinet</p>
+                  <p class="price"><span class="strike-txt"><strike class="text-secondary">₹15000.00</strike></span> ₹13800.00
+                  </p>
+                </div>
+
+                 <div class="d-flex flex-column col-12 col-lg-4 m-auto individual-card p-lg-4">
+                  <div class="s-img1 s-ig6 d-flex">
+                    <div class="s-cont">
+                    <p class="cont">QUICK VIEW</p>
+                  </div>
+                  </div>
+                  <div class="d-flex flex-row justify-content-between pt-2 kitchen">
+                  <p class="text-secondary">Kitchens</p>
+                  <i class="fa-regular fa-heart head3"></i>
+                </div>
+                  <p class="prd-txt">Designer Shaker Kitchen Cabinet</p>
+                  <p class="price"><span class="strike-txt"><strike class="text-secondary">₹15000.00</strike></span> ₹13800.00
+                  </p>
+                </div>
+    </div>
+
+    <div class="d-flex justify-content-center align-content-center m-auto mt-lg-4 mb-lg-4 pb-lg-3 col-12 col-lg-6">
+      <button class="p-2 bg-transparent border-2 col-lg-3 fw-bold">VIEW MORE</button>
+    </div>
+
+
+  </div>
+</div>
+</div>
+</div>
+</div>
+<div class="contract-whole pb-2">
+  <div class="container">
+     <div class="head2 pt-lg-4">
+            <p class="head3 text-center pt-lg-3">Find Professional Contractors</p>
+            <p class="m-lg-4 fst-normal fw-medium text-center head-h2">Connect with trusted professionals for cabinet installation construction remodeling services</p>
+          </div>
+          <div class="card-div d-flex flex-wrap col-12 align-content-center pb-lg-4">
+            <div class="white-cards">
+              <p>ACOUSTIC CEILINGS</p>
+            </div>
+            <div class=" white-cards">
+              <p>AIR CONDITIONING/ HEATING</p>
+            </div>
+            <div class=" white-cards">
+              <p>APPLIANCE INSTALLATION</p>
+            </div>
+            <div class=" white-cards">
+              <p>APPLIANCE REPAIRS</p>
+            </div>
+            <div class="white-cards">
+              <p>APPLIANCE SALES</p>
+            </div>
+            <div class="  white-cards">
+              <p>ARCHITECTS</p>
+            </div>
+            <div class="  white-cards">
+              <p>ASPHALT/PAVING</p>
+            </div>
+            <div class="  white-cards">
+              <p>ATTORNEYS</p>
+            </div>
+            <div class="  white-cards">
+              <p>BACKHOE & TRACTOR</p>
+            </div>
+            <div class="  white-cards">
+              <p>CABINETS</p>
+            </div>
+            <div class="  white-cards">
+              <p>CARPENTRY - FRAMING</p>
+            </div>
+            <div class="  white-cards">
+              <p>CARPENTRY - FINISH</p>
+            </div>
+            <div class="  white-cards">
+              <p>CARPET CLEANING</p>
+            </div>
+            <div class="  white-cards">
+              <p>CARPET SALES</p>
+            </div>
+            <div class="  white-cards">
+              <p>CARPET INSTALLATION</p>
+            </div>
+            <div class="  white-cards">
+              <p>CONCRETE / CEMENT</p>
+            </div>
+            <div class="  white-cards">
+              <p>DECKS</p>
+            </div>
+
+            <div class="  white-cards">
+              <p>DEMOLITION</p>
+            </div>
+            <div class="  white-cards">
+              <p>COUNTERTOPS - GRANITE</p>
+            </div>
+            <div class="  white-cards">
+              <p>COUNTER TOPS - LAMINATE</p>
+            </div>
+            <div class="  white-cards">
+              <p>COUNTERTOPS - TILE</p>
+            </div>
+
+            <div class="  white-cards">
+              <p>DOOR SALES</p>
+            </div>
+            <div class="  white-cards">
+              <p>DOOR INSTALLATION</p>
+            </div>
+            <div class="white-cards">
+              <p>DRYWALL INSTALLATION</p>
+            </div>
+            <div class="white-cards">
+              <p>ELECTRICIAN</p>
+            </div>
+            <div class="white-cards">
+              <p>FENCING</p>
+            </div>
+            <div class="white-cards">
+              <p>FIREPLACE</p>
+            </div>
+            <div class="white-cards">
+              <p>RAIN GUTTERS</p>
+            </div>
+          </div>
+  </div>
+</div>
+</div>
+<div class="place-whole">
+  <div class="container">
+    <div class="d-flex car-div justify-content-between col-12 gap-4 m-auto m-lg-4">
+      <div class="d-flex flex-column col-12 col-lg-6 m-auto">
+        <p class="head3 mt-2 mb-2 mt-lg-4">Place Your Order By Phone</p>
+        <p class="navbar-nav">Prefer ordering by phone Our team is available to assist you with product details custom cabinet orders countertops furniture and installation guidance Simply call us during our phone order hours and our specialists will help you complete your order quickly</p> 
+      <iframe class="m-4 iframe-map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15225.645893082381!2d78.38049348715818!3d17.440009100000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb91e1c8349aed%3A0xb36d7a3998884a59!2sHOME%20DECOR%20EXPRESS!5e0!3m2!1sen!2sin!4v1778349424721!5m2!1sen!2sin" width="600" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+</div>
+<div class="d-flex flex-column col-12 col-lg-6 m-auto">
+  <p class="head3">Phone Order Information</p>
+  <div class="call d-flex align-items-center m-2">
+    <i class="fa-solid fa-phone-volume phone"></i>
+    <div class="d-flex flex-column ">
+      <p class="prd-txt">Call Us</p>
+      <p class="navbar-nav">+91 8688981360</p>
+    </div>
+  </div>
+
+  <div class="call d-flex align-items-center m-2">
+    <i class="fa-solid fa-fax phone"></i>
+    <div class="d-flex flex-column ">
+      <p class="prd-txt">Our Fax</p>
+      <p class="navbar-nav">760-294-1369</p>
+    </div>
+  </div>
+
+  <div class="call d-flex align-items-center m-2">
+    <i class="fa-regular fa-clock phone"></i>
+    <div class="d-flex flex-column ">
+      <p class="prd-txt">Orders Time</p>
+      <p class="navbar-nav">9:00 AM and 4:00 PM PST</p>
+    </div>
+  </div>
+  
+<p class="prd-txt">Customer Support</p>
+<p class="navbar-nav pt-2 col-12 col-lg-10">Our support team is ready to help you place orders answer product questions and guide you through cabinet countertop and furniture selections</p>
+<button class="m-3 col-4 col-lg-3 shop-now">Claim Now</button>
+</div>
+    </div>
+  </div>
+</div>
+<div class="whole-footer">
+  <div class="container">
+    <div class="d-flex car-div justify-content-center gap-2 m-auto">
+      <div class="d-flex flex-column col-12 col-lg-3 p-2 m-1">
+        <img src="assets/logo.png" alt="" class="head-logo m-3">
+        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.</p>
+        <br>
+        <p class="price">Follow Us</p>
+         <ul class="d-flex align-items-start ps-0 gap-2">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-instagram text-white" viewBox="0 0 16 16">
+  <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
+</svg>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="#about"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-facebook text-white" viewBox="0 0 16 16">
+  <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
+</svg></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="#about"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter text-white" viewBox="0 0 16 16">
+  <path d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334q.002-.211-.006-.422A6.7 6.7 0 0 0 16 3.542a6.7 6.7 0 0 1-1.889.518 3.3 3.3 0 0 0 1.447-1.817 6.5 6.5 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.32 9.32 0 0 1-6.767-3.429 3.29 3.29 0 0 0 1.018 4.382A3.3 3.3 0 0 1 .64 6.575v.045a3.29 3.29 0 0 0 2.632 3.218 3.2 3.2 0 0 1-.865.115 3 3 0 0 1-.614-.057 3.28 3.28 0 0 0 3.067 2.277A6.6 6.6 0 0 1 .78 13.58a6 6 0 0 1-.78-.045A9.34 9.34 0 0 0 5.026 15"/>
+</svg></a>
+        </li>
+        </ul>
+        
+
+      </div>
+      <div class="col-12 col-lg-3 mt-lg-4 mb-lg-3">
+        <p class="cont m-2">QUICK LINKS</p>
+        <li>Home</li>
+        <li>Abount</li>
+        <li>Contact Us</li>
+        <li>Contractor Directory</li>
+        <li>Contractor Listing Form</li>
+        <li>InfoBase</li>
+      </div>
+      
+      <div class="col-12 col-lg-3 mt-lg-4 mb-lg-3">
+        <p class="cont m-2">PRODUCT CATEGORIES</p>
+        <li>Kitchens</li>
+        <li>Bathrooms</li>
+        <li>Furniture</li>
+        <li>Countertops</li>
+        <li>Mantels</li>
+        <li>Butcher Block</li>
+      </div>
+
+      <div class="col-12 col-lg-3 mt-lg-4 mb-lg-3">
+        <p class="cont m-2">CUSTOMER SUPPORT</p>
+        <li>Phone Orders</li>
+        <li>Privacy Policy</li>
+        <li>Terms and Conditions</li>
+        <li>Help and FAQs</li>
+      </div>
+
+    </div>
+    <hr class="br-tag">
+    <div class="pb-lg-2">
+      <p class="d-flex text-center justify-content-center mb-2 pb-2 fs-5">Copyright © 2025 eCabinates. All Rights Reserved.</p>
+    </div>
+
+  </div>
+  
+</div>
+
+
+
+
+    
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+</html>
